@@ -1,0 +1,910 @@
+﻿#k_k_taga_ning
+##d_taga_jianning
+###c_taga_jianning
+####b_taga_dianchi
+11475 = {
+	culture = yi
+	rite = bimoism
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+####b_taga_yuyuan
+10444 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_jianling
+10448 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_jianning
+###c_taga_shuangbai
+####b_taga_shuangbai
+10445 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+		}
+	}
+}
+
+##d_taga_jianning
+###c_taga_guchang
+####b_taga_guchang
+10437 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+		}
+	}
+}
+
+####b_taga_qinzang
+10872 = {
+	culture = yi
+	rite = bimoism
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+####b_taga_lianran
+11487 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+		}
+	}
+}
+
+##d_taga_jianning
+###c_taga_cunma
+####b_taga_cunma
+10229 = {
+	culture = yi
+	rite = mahayana
+	rite = acharya
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+}
+
+##d_taga_jianning
+###c_taga_weixian
+####b_taga_weixian
+10230 = {
+	holding = none
+}
+
+####b_taga_muma
+13055 = {
+	holding = none
+}
+
+####b_taga_tonglai
+10424 = {
+	culture = yi
+	rite = bimoism
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+}
+
+####b_taga_kunze
+10435 = {
+	holding = none
+}
+
+##d_taga_jianning
+###c_taga_mudan
+####b_taga_mudan
+10191 = {
+	culture = yi
+	rite = bimoism
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+####b_taga_loujiang
+13150 = {
+	holding = none
+}
+
+####b_taga_xiuyun
+13153 = {
+	holding = none
+
+	280.1.1 = {
+		province_size = 4
+	}
+}
+
+##d_taga_jianning
+###c_taga_tangao
+####b_taga_tangao
+13152 = {
+	culture = yi
+	rite = bimoism
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+		}
+	}
+}
+
+####b_taga_lengqiu
+13151 = {
+	holding = none
+}
+
+####b_taga_xinding
+10192 = {
+	holding = none
+}
+
+##d_taga_yunnan
+###c_taga_yunnan
+####b_taga_yunan
+11490 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+}
+
+####b_taga_xielong
+10869 = {
+	culture = bai
+	rite = vajrayana
+	rite = acharya
+	holding = castle_holding
+
+	280.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = entrepot_location_district
+				level = 1
+				buildings = {
+					entrepot_aromatic_market_1
+				}
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+}
+
+####b_taga_yunping
+12863 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_keyu
+10875 = {
+	culture = bai
+	rite = vajrayana
+	rite = acharya
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_yunnan
+###c_taga_yongning
+####b_taga_yongning_n
+10884 = {
+	culture = yi
+	rite = bimoism
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_yunnan
+###c_taga_suijiu
+####b_taga_suijiu
+10874 = {
+	culture = yi
+	rite = bimoism
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yunnan
+###c_taga_gufu
+####b_taga_gufu
+10865 = {
+	culture = bai
+	rite = bimoism
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yunnan
+###c_taga_nongdong
+####b_taga_nongdong
+10863 = {
+	culture = bai
+	rite = bimoism
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_qingling
+10867 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_xinggu
+###c_taga_bengu
+####b_taga_bengu
+11489 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_dutang
+10891 = {
+	culture = bai
+	rite = vajrayana
+	rite = acharya
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = rice_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_xisui
+10890 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+		}
+	}
+}
+
+####b_taga_jincheng
+11477 = {
+	holding = none
+}
+
+##d_taga_xinggu
+###c_taga_louwo
+####b_taga_louwo
+10449 = {
+	holding = none
+}
+
+####b_taga_hanxing
+10190 = {
+	culture = yi
+	rite = bimoism
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_xinggu
+###c_taga_gouting
+####b_taga_gouting
+13093 = {
+	culture = yi
+	rite = bimoism
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+}
+
+##d_taga_xinggu
+###c_taga_lvgao
+####b_taga_lvgao
+9837 = {
+	culture = yi
+	rite = bimoism
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+		}
+	}
+}
+
+####b_taga_wuduo
+9838 = {
+	holding = none
+}
+
+##d_taga_xinggu
+###c_taga_wanwen
+####b_taga_wanwen
+10450 = {
+	rite = vajrayana
+	rite = acharya
+	culture = yi
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_tanfeng
+10467 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+		}
+	}
+}
+
+##d_taga_xinggu
+###c_taga_shengxiu
+####b_taga_shengxiu
+10889 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_yongchang
+####b_taga_buwei
+10900 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_xitang
+10901 = {
+	culture = bai
+	rite = vajrayana
+	rite = acharya
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = jizu_shan_temples_01_district
+				level = 1
+			}
+		}
+	}
+}
+
+####b_taga_bisu
+10899 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+####b_taga_bonan
+11476 = {
+	culture = bai
+	rite = vajrayana
+	rite = acharya
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_ailao
+####b_taga_ailao
+10976 = {
+	culture = tai
+	rite = satsana_phi
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_yongxiang
+####b_taga_yongxiang
+10894 = {
+	culture = tai
+	rite = satsana_phi
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_nanfu
+####b_taga_nanfu
+11482 = {
+	culture = tai
+	rite = satsana_phi
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_yongshou
+####b_taga_yongshou
+11329 = {
+	holding = none
+
+	280.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_ailao
+####b_taga_my_ailao
+9484 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_bonan
+####b_taga_my_bonan
+9488 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_kunming
+####b_taga_my_kunming
+9476 = {
+	culture = han
+	rite = mahayana
+	rite = yogacara
+	holding = castle_holding
+
+	280.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = household_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = entrepot_location_district
+				level = 1
+				buildings = {
+					entrepot_mercers_market_1
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_luduo
+####b_taga_my_luduo
+9480 = {
+	holding = church_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_yuandu
+####b_taga_my_yuandu
+9507 = {
+	holding = none
+
+	280.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_daner
+####b_taga_my_daner
+9505 = {
+	culture = han
+	rite = yogacara
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = medicaments_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_chuanxiong
+####b_taga_my_chuanxiong
+9504 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_luopu
+####b_taga_my_luopu
+9510 = {
+	culture = tuyuhun #Tuoba
+	rite = manichean
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_piaoyue
+####b_taga_my_piaoyue
+9548 = {
+	holding = none #nomad
+}
+
+##d_taga_yongchang
+###c_taga_my_minpu
+####b_taga_my_minpu
+9489 = {
+	culture = yughur
+	rite = manichean #avatamsaka
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
+}
+
+##d_taga_yongchang
+###c_taga_my_taga_jiuliao
+####b_taga_my_jiuliao
+9508 = {
+	holding = none #nomad
+}
+

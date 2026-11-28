@@ -81,6 +81,68 @@ class TAGA_Parser:
 
         return hierarchy
 
+    def walk_counties(self):
+        """
+        按文件顺序遍历领地层级，产出郡级元组：
+            (kingdom, duchy, county, [(barony, province_id), ...])
+        kingdom/duchy 可能为 None（郡直接挂在帝国或根层级下时）。
+        非 [ekdcb]_ 前缀的行（如 h_xxx）按缩进占位处理但不返回。
+        """
+        content = self._read_file()
+        lines = content.splitlines()
+        # 栈元素：(缩进, 头衔键)； kingdom/duchy/county 为最近出现的对应层级
+        stack = []
+        kingdom = duchy = county = None
+        baronies = []
+
+        def flush():
+            nonlocal county, baronies
+            if county is not None and baronies:
+                yield (kingdom, duchy, county, list(baronies))
+            baronies = []
+
+        for line in lines:
+            stripped = line.strip()
+            if not stripped or stripped.startswith('#'):
+                continue
+
+            indent_str = line[:len(line) - len(line.lstrip())]
+            indent = len(indent_str.replace('\t', '    '))
+
+            # 省份行：归属当前男爵
+            m = re.match(r'province\s*=\s*(\d+)', stripped)
+            if m:
+                if stack:
+                    baronies.append((stack[-1][1], int(m.group(1))))
+                continue
+
+            # 头衔定义行（含 h_ 等非标准前缀，仅用于占位）
+            m = re.match(r'^([a-z]_[a-zA-Z0-9_]+)\s*=', stripped)
+            if not m:
+                continue
+            title = m.group(1)
+
+            while stack and stack[-1][0] >= indent:
+                popped = stack.pop()[1]
+                if popped == county:
+                    yield from flush()
+                    county = None
+                elif popped == duchy:
+                    duchy = None
+                elif popped == kingdom:
+                    kingdom = None
+
+            if title.startswith('k_'):
+                kingdom = title
+            elif title.startswith('d_'):
+                duchy = title
+            elif title.startswith('c_'):
+                yield from flush()
+                county = title
+            stack.append((indent, title))
+
+        yield from flush()
+
     def get_provinces_for_title(self, title_key: str) -> List[int]:
         """
         递归获取指定头衔及其所有子头衔所包含的省份编号。

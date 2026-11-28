@@ -1,0 +1,199 @@
+﻿#k_k_taga_henei
+##d_taga_henei
+###c_taga_henei
+####b_taga_yewang
+10159 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+####b_taga_zhouxian
+10989 = {
+	culture = kachin
+	rite = satsana_phi
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = amber_district
+			}
+		}
+	}
+}
+
+####b_taga_shanyang
+10981 = {
+	holding = none
+}
+
+##d_taga_henei
+###c_taga_zhi
+####b_taga_zhi
+10990 = {
+	holding = none
+}
+
+####b_taga_heyang
+10980 = {
+	holding = none
+}
+
+####b_taga_qinshui
+10405 = {
+	culture = han
+	rite = mahayana
+	rite = dhyana
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fruit_district
+				level = 3
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+##d_taga_henei
+###c_taga_huai
+####b_taga_huai
+10991 = {
+	holding = none
+}
+
+####b_taga_pinggao
+11481 = {
+	culture = kachin
+	rite = satsana_phi
+	holding = tribal_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+####b_taga_wen
+11473 = {
+	holding = none
+}
+
+##d_taga_ji
+###c_taga_ji
+####b_taga_ji
+10356 = {
+	culture = han
+	rite = vajrayana
+	rite = mantrayana
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 3
+				buildings = {
+					beer_brewery_1
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+}
+
+####b_taga_huojia
+11480 = {
+	holding = none
+}
+
+####b_taga_xiuwu
+10987 = {
+	culture = kachin
+	rite = satsana_phi
+	holding = castle_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+}
+
+####b_taga_gong
+10988 = {
+	holding = none
+}
+
+##d_taga_ji
+###c_taga_zhaoge
+####b_taga_zhaoge
+10355 = {
+	holding = city_holding
+
+	280.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+}
+
+####b_taga_linlv
+10984 = {
+	holding = none
+}
+

@@ -821,7 +821,7 @@ h_taga_hanjin = {
 			}
 			d_taga_leling = {
 				color = { 77 133 178 }
-				capital = c_taga_yanci
+				capital = c_taga_yanci_j
 				c_taga_yanci_j = {
 					color = { 63 132 188 }
 					b_taga_yanci = {
@@ -2246,7 +2246,7 @@ h_taga_hanjin = {
 		k_taga_jiang = {
 			color = { 188 168 63 }
 
-			capital = c_hongzhou
+			capital = c_taga_nanchang
 
 			d_taga_yuzhang = {
 				color = { 191 173 97 }
@@ -4746,11 +4746,11 @@ h_taga_hanjin = {
 	}
 	e_taga_jiao = {
 		color = { 76 67 192 }
-		capital = c_taga_nanhai
+		capital = c_taga_fanyu
 
 		k_taga_guang = {
 			color = { 63 65 188 }
-			capital = c_taga_nanhai
+			capital = c_taga_fanyu
 
 			d_taga_nanhai = {
 				color = { 99 102 193 }
