@@ -1,0 +1,11 @@
+version="0.1.01"
+name="TheAshenGoldenAge"
+tags={
+	"Bookmarks"
+}
+replace_path="common/landed_titles"
+replace_path="history/provinces"
+replace_path="history/characters"
+replace_path="history/titles"
+supported_version="1.21.0"
+path="D:/CloudyInkForge/CK3/TheAshenGoldenAge/TheAshenGoldenAge"
