@@ -1,2 +1,29 @@
-# CK3 crash diagnostics (large gamestate dumps + error logs)
+# ==========================================================
+# The Ashen Golden Age — 仓库忽略规则
+# 原则：根目录下只保留 tools/ 与 TheAshenGoldenAge/ 两个文件夹，
+#       其余现有文件夹一律不纳入版本管理。
+# ==========================================================
+
+# ---- 只保留的两个文件夹（无需写规则，放在这里说明，防止有人误删）----
+# !tools/
+# !TheAshenGoldenAge/
+
+# ---- 其余根目录文件夹：全部忽略 ----
+/OLD/
+/rubbish/
+
+# ---- 编辑器 / 本地工具 / 缓存目录 ----
+/.vscode/
+/.workbuddy/
+/.zcode/
+
+# ---- CK3 崩溃诊断产物（大型 gamestate 转储 + 错误日志）----
 crash_slices/
+
+# ---- 常见临时与系统文件（防止日后混入）----
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
