@@ -11,11 +11,13 @@
 # ---- 其余根目录文件夹：全部忽略 ----
 /OLD/
 /rubbish/
+/docs/
 
 # ---- 编辑器 / 本地工具 / 缓存目录 ----
 /.vscode/
 /.workbuddy/
 /.zcode/
+/.trae-html-share-packages/
 
 # ---- CK3 崩溃诊断产物（大型 gamestate 转储 + 错误日志）----
 crash_slices/
