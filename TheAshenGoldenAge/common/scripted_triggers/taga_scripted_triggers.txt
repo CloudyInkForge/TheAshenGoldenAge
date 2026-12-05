@@ -1,0 +1,21 @@
+﻿# The Ashen Golden Age - 自定义脚本触发器
+
+# 本伯爵领是否属于边境（与他国接壤，或本身沿海）
+# 作用域：county
+taga_is_border_county_trigger = {
+	OR = {
+		AND = {
+			exists = holder
+			any_county_province = {
+				any_neighboring_province = {
+					exists = holder
+					exists = county.holder
+					county.holder.top_liege != root.holder.top_liege
+				}
+			}
+		}
+		any_county_province = {
+			is_coastal = yes
+		}
+	}
+}

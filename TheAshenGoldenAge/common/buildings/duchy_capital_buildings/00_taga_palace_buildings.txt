@@ -1,0 +1,897 @@
+﻿# The Ashen Golden Age - 宫殿（duchy_capital 区划）建筑
+# 主建筑：禁中；内廷十四座子建筑选五
+
+taga_palace_core_01 = {
+	type_icon = "special_buildings/forbidden_city.dds"
+	cost_gold = 75
+	construction_time = 180
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_prestige = 0.1
+		control_baseline_add = 3
+		monthly_urban_tax = 0.02
+		province_size_baseline_add = 8
+		monthly_civic_tax = -0.15
+	}
+	character_modifier = {
+		court_grandeur_baseline_add = 2
+		health = 0.02
+	}
+	is_enabled = {
+		scope:holder = { highest_held_title_tier >= tier_duke }
+	}
+	next_building = taga_palace_core_02
+	ai_value = {
+		base = 8.9
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+		ai_duchy_new_district_modifier = yes
+	}
+}
+
+taga_palace_core_02 = {
+	cost_gold = 150
+	construction_time = 240
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_prestige = 0.2
+		control_baseline_add = 6
+		monthly_urban_tax = 0.04
+		province_size_baseline_add = 16
+		monthly_civic_tax = -0.3
+	}
+	character_modifier = {
+		court_grandeur_baseline_add = 4
+		health = 0.04
+	}
+	is_enabled = {
+		scope:holder = { highest_held_title_tier >= tier_duke }
+	}
+	next_building = taga_palace_core_03
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_palace_core_03 = {
+	cost_gold = 300
+	construction_time = 300
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_prestige = 0.3
+		control_baseline_add = 9
+		monthly_urban_tax = 0.06
+		province_size_baseline_add = 24
+		monthly_civic_tax = -0.45
+	}
+	character_modifier = {
+		court_grandeur_baseline_add = 6
+		health = 0.06
+	}
+	is_enabled = {
+		scope:holder = { highest_held_title_tier >= tier_duke }
+	}
+	next_building = taga_palace_core_04
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 8 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_palace_core_04 = {
+	cost_gold = 450
+	construction_time = 360
+	province_modifier = {
+		building_slots_for_host_district = 5
+		monthly_prestige = 0.4
+		control_baseline_add = 12
+		monthly_urban_tax = 0.08
+		province_size_baseline_add = 32
+		monthly_civic_tax = -0.6
+	}
+	character_modifier = {
+		court_grandeur_baseline_add = 8
+		health = 0.08
+	}
+	is_enabled = {
+		scope:holder = { highest_held_title_tier >= tier_duke }
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 10 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_palace_hall_01 = {
+	type_icon = "special_buildings/kaifeng_palace.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_prestige = 0.08
+		control_baseline_add = 2
+		monthly_civic_tax = -0.05
+	}
+	next_building = taga_palace_hall_02
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+	}
+}
+
+taga_palace_hall_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_prestige = 0.16
+		control_baseline_add = 4
+		monthly_civic_tax = -0.1
+	}
+	next_building = taga_palace_hall_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+	}
+}
+
+taga_palace_hall_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_prestige = 0.24
+		control_baseline_add = 6
+		monthly_civic_tax = -0.15
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+	}
+}
+
+taga_palace_inner_01 = {
+	type_icon = "regular_buildings/royal_inner_court.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		popular_opinion_add = 2
+		prosperity_growth = 0.004
+		monthly_civic_tax = -0.06
+	}
+	next_building = taga_palace_inner_02
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+	}
+}
+
+taga_palace_inner_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		popular_opinion_add = 4
+		prosperity_growth = 0.008
+		monthly_civic_tax = -0.12
+	}
+	next_building = taga_palace_inner_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+	}
+}
+
+taga_palace_inner_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		popular_opinion_add = 6
+		prosperity_growth = 0.012
+		monthly_civic_tax = -0.18
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+	}
+}
+
+taga_palace_harem_01 = {
+	type_icon = "regular_buildings/manor_parlor.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_prestige = 0.05
+		monthly_civic_tax = -0.04
+	}
+	character_modifier = {
+		health = 0.01
+	}
+	next_building = taga_palace_harem_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_palace_harem_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_prestige = 0.1
+		monthly_civic_tax = -0.08
+	}
+	character_modifier = {
+		health = 0.02
+	}
+	next_building = taga_palace_harem_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_palace_harem_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_prestige = 0.15
+		monthly_civic_tax = -0.12
+	}
+	character_modifier = {
+		health = 0.03
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_palace_empress_01 = {
+	type_icon = "regular_buildings/reception_suites.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		popular_opinion_add = 2
+		prosperity_growth = 0.003
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_palace_empress_02
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_palace_empress_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		popular_opinion_add = 4
+		prosperity_growth = 0.006
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_palace_empress_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_palace_empress_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		popular_opinion_add = 6
+		prosperity_growth = 0.009
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_palace_dowager_01 = {
+	type_icon = "regular_buildings/reception_rooms.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 2
+		popular_opinion_add = 1
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_palace_dowager_02
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+	}
+}
+
+taga_palace_dowager_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 4
+		popular_opinion_add = 2
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_palace_dowager_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+	}
+}
+
+taga_palace_dowager_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 6
+		popular_opinion_add = 3
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+	}
+}
+
+taga_palace_crown_01 = {
+	type_icon = "regular_buildings/manor_chamber_blocks.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_prestige = 0.05
+		monthly_civic_tax = -0.04
+	}
+	character_modifier = {
+		legitimacy_gain_mult = 0.05
+	}
+	next_building = taga_palace_crown_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_palace_crown_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_prestige = 0.1
+		monthly_civic_tax = -0.08
+	}
+	character_modifier = {
+		legitimacy_gain_mult = 0.1
+	}
+	next_building = taga_palace_crown_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_palace_crown_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_prestige = 0.15
+		monthly_civic_tax = -0.12
+	}
+	character_modifier = {
+		legitimacy_gain_mult = 0.15
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_palace_secondary_01 = {
+	type_icon = "special_buildings/despot_palace.dds"
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_prestige = 0.1
+		popular_opinion_add = -1
+		monthly_civic_tax = -0.1
+	}
+	next_building = taga_palace_secondary_02
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		modifier = { factor = 0.6 }
+	}
+}
+
+taga_palace_secondary_02 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_prestige = 0.2
+		popular_opinion_add = -2
+		monthly_civic_tax = -0.2
+	}
+	next_building = taga_palace_secondary_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		modifier = { factor = 0.6 }
+	}
+}
+
+taga_palace_secondary_03 = {
+	cost_gold = 480
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_prestige = 0.3
+		popular_opinion_add = -3
+		monthly_civic_tax = -0.3
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		modifier = { factor = 0.6 }
+	}
+}
+
+taga_palace_park_01 = {
+	type_icon = "duchy_buildings/royal_hunting_grounds.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		prosperity_growth = 0.006
+		popular_opinion_add = -2
+		province_size_baseline_add = -6
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_palace_park_02
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		modifier = { factor = 0.8 }
+	}
+}
+
+taga_palace_park_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		prosperity_growth = 0.012
+		popular_opinion_add = -4
+		province_size_baseline_add = -12
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_palace_park_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		modifier = { factor = 0.8 }
+	}
+}
+
+taga_palace_park_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		prosperity_growth = 0.018
+		popular_opinion_add = -6
+		province_size_baseline_add = -18
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		modifier = { factor = 0.8 }
+	}
+}
+
+taga_three_excellencies_01 = {
+	type_icon = "regular_buildings/great_council_chambers.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 3
+		monthly_control_change_when_below_baseline_add = 0.01
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_three_excellencies_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+	}
+}
+
+taga_three_excellencies_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 6
+		monthly_control_change_when_below_baseline_add = 0.02
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_three_excellencies_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+	}
+}
+
+taga_three_excellencies_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 9
+		monthly_control_change_when_below_baseline_add = 0.03
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+	}
+}
+
+taga_observatory_01 = {
+	type_icon = "special_buildings/dengfeng_observatory.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_prestige = 0.05
+		epidemic_resistance = 6
+		monthly_civic_tax = -0.03
+	}
+	next_building = taga_observatory_02
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_observatory_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_prestige = 0.1
+		epidemic_resistance = 12
+		monthly_civic_tax = -0.06
+	}
+	next_building = taga_observatory_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_observatory_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_prestige = 0.15
+		epidemic_resistance = 20
+		monthly_civic_tax = -0.09
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_mingtang_01 = {
+	type_icon = "special_buildings/confucius_temple.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		popular_opinion_add = 2
+		monthly_piety = 0.1
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_mingtang_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_mingtang_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		popular_opinion_add = 4
+		monthly_piety = 0.2
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_mingtang_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_mingtang_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		popular_opinion_add = 6
+		monthly_piety = 0.3
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_ancestral_temple_01 = {
+	type_icon = "regular_buildings/royal_mausoleum.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_piety = 0.15
+		popular_opinion_add = 1
+		control_baseline_add = 1
+		monthly_civic_tax = -0.03
+	}
+	next_building = taga_ancestral_temple_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_ancestral_temple_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_piety = 0.3
+		popular_opinion_add = 2
+		control_baseline_add = 2
+		monthly_civic_tax = -0.06
+	}
+	next_building = taga_ancestral_temple_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_ancestral_temple_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_piety = 0.45
+		popular_opinion_add = 3
+		control_baseline_add = 3
+		monthly_civic_tax = -0.09
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_imperial_guard_01 = {
+	type_icon = "special_buildings/celestial_great_barracks.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 40
+	max_garrison = 50
+	province_modifier = {
+		stationed_heavy_infantry_damage_mult = 0.025
+		stationed_heavy_infantry_toughness_mult = 0.025
+		monthly_civic_tax = -0.06
+	}
+	next_building = taga_imperial_guard_02
+	ai_value = {
+		base = 9.3
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_military_context_modifier = yes
+		ai_heavy_infantry_modifier = yes
+	}
+}
+
+taga_imperial_guard_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 80
+	max_garrison = 100
+	province_modifier = {
+		stationed_heavy_infantry_damage_mult = 0.05
+		stationed_heavy_infantry_toughness_mult = 0.05
+		monthly_civic_tax = -0.12
+	}
+	next_building = taga_imperial_guard_03
+	ai_value = {
+		base = 9.1
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_military_context_modifier = yes
+		ai_heavy_infantry_modifier = yes
+	}
+}
+
+taga_imperial_guard_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 120
+	max_garrison = 150
+	province_modifier = {
+		stationed_heavy_infantry_damage_mult = 0.075
+		stationed_heavy_infantry_toughness_mult = 0.075
+		monthly_civic_tax = -0.18
+	}
+	ai_value = {
+		base = 9.0
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_military_context_modifier = yes
+		ai_heavy_infantry_modifier = yes
+	}
+}
+
+taga_gate_tower_01 = {
+	type_icon = "regular_buildings/watchtowers.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		defender_holding_advantage = 3
+		monthly_prestige = 0.06
+		travel_danger = -5
+		monthly_civic_tax = -0.05
+	}
+	next_building = taga_gate_tower_02
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_gate_tower_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		defender_holding_advantage = 6
+		monthly_prestige = 0.12
+		travel_danger = -10
+		monthly_civic_tax = -0.1
+	}
+	next_building = taga_gate_tower_03
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_gate_tower_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		defender_holding_advantage = 9
+		monthly_prestige = 0.18
+		travel_danger = -15
+		monthly_civic_tax = -0.15
+	}
+	ai_value = {
+		base = 8.5
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}

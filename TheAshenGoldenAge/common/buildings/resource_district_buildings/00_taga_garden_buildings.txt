@@ -1,0 +1,644 @@
+﻿# The Ashen Golden Age - 园圃（resource 区划）建筑
+# 主建筑：麻田；经济作物与纺织作物合一
+
+taga_hemp_field_01 = {
+	type_icon = "district_buildings/hemp_district.dds"
+	cost_gold = 50
+	construction_time = 180
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_agricultural_tax = 0.1
+		monthly_artisan_tax = 0.03
+		agricultural_tax_mult = 0.02
+		province_size_baseline_add = 6
+		prosperity_growth = 0.004
+		supply_limit = 40
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_hemp_field_02
+	show_disabled = yes
+	ai_value = {
+		base = 10.5
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_hemp_field_02 = {
+	cost_gold = 100
+	construction_time = 240
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_agricultural_tax = 0.17
+		monthly_artisan_tax = 0.06
+		agricultural_tax_mult = 0.04
+		province_size_baseline_add = 12
+		prosperity_growth = 0.008
+		supply_limit = 80
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_hemp_field_03
+	show_disabled = yes
+	ai_value = {
+		base = 10.2
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_hemp_field_03 = {
+	cost_gold = 200
+	construction_time = 300
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_agricultural_tax = 0.23
+		monthly_artisan_tax = 0.09
+		agricultural_tax_mult = 0.06
+		province_size_baseline_add = 18
+		prosperity_growth = 0.012
+		supply_limit = 120
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_hemp_field_04
+	show_disabled = yes
+	ai_value = {
+		base = 9.8
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_hemp_field_04 = {
+	cost_gold = 300
+	construction_time = 360
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_agricultural_tax = 0.3
+		monthly_artisan_tax = 0.12
+		agricultural_tax_mult = 0.08
+		province_size_baseline_add = 24
+		prosperity_growth = 0.016
+		supply_limit = 160
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.4
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_mulberry_garden_01 = {
+	type_icon = "resource_buildings/silk_buildings.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.05
+		monthly_prestige = 0.01
+		province_size_baseline_add = 2
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_mulberry_garden_02
+	show_disabled = yes
+	ai_value = {
+		base = 9.4
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_mulberry_garden_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.1
+		monthly_prestige = 0.02
+		province_size_baseline_add = 4
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_mulberry_garden_03
+	show_disabled = yes
+	ai_value = {
+		base = 9.2
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_mulberry_garden_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.15
+		monthly_prestige = 0.03
+		province_size_baseline_add = 6
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_hemp_lower_01 = {
+	type_icon = "resource_buildings/hemp_thatching.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.05
+		province_size_baseline_add = 6
+		inverted_prosperity_per_province_size_level = 0.0002
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_hemp_lower_02
+	show_disabled = yes
+	ai_value = {
+		base = 9.2
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_hemp_lower_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.1
+		province_size_baseline_add = 12
+		inverted_prosperity_per_province_size_level = 0.0004
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_hemp_lower_03
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_hemp_lower_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.15
+		province_size_baseline_add = 18
+		inverted_prosperity_per_province_size_level = 0.0006
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.8
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_jujube_garden_01 = {
+	type_icon = "old_buildings/orchards.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.06
+		supply_limit = 50
+		popular_opinion_add = 1
+	}
+	next_building = taga_jujube_garden_02
+	ai_value = {
+		base = 9.6
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_jujube_garden_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.12
+		supply_limit = 100
+		popular_opinion_add = 2
+	}
+	next_building = taga_jujube_garden_03
+	ai_value = {
+		base = 9.3
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_jujube_garden_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.18
+		supply_limit = 150
+		popular_opinion_add = 3
+	}
+	ai_value = {
+		base = 9
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_orchard_01 = {
+	type_icon = "old_buildings/orchards.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.07
+		popular_opinion_add = 1
+		prosperity_growth = 0.002
+	}
+	can_construct_potential = {
+		NOT = { OR = { terrain = TAGA_DSR terrain = TAGA_GOB } }
+	}
+	next_building = taga_orchard_02
+	show_disabled = yes
+	ai_value = {
+		base = 9.6
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_orchard_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.14
+		popular_opinion_add = 2
+		prosperity_growth = 0.004
+	}
+	can_construct_potential = {
+		NOT = { OR = { terrain = TAGA_DSR terrain = TAGA_GOB } }
+	}
+	next_building = taga_orchard_03
+	show_disabled = yes
+	ai_value = {
+		base = 9.3
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_orchard_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.21
+		popular_opinion_add = 3
+		prosperity_growth = 0.006
+	}
+	can_construct_potential = {
+		NOT = { OR = { terrain = TAGA_DSR terrain = TAGA_GOB } }
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_citrus_garden_01 = {
+	type_icon = "resource_buildings/fruit_buildings.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.08
+		monthly_urban_tax = 0.01
+		prosperity_growth = 0.002
+	}
+	can_construct_potential = {
+				OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+		}
+	}
+	next_building = taga_citrus_garden_02
+	show_disabled = yes
+	ai_value = {
+		base = 9.4
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_citrus_garden_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		monthly_urban_tax = 0.02
+		prosperity_growth = 0.004
+	}
+	can_construct_potential = {
+				OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+		}
+	}
+	next_building = taga_citrus_garden_03
+	show_disabled = yes
+	ai_value = {
+		base = 9.2
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_citrus_garden_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.24
+		monthly_urban_tax = 0.03
+		prosperity_growth = 0.006
+	}
+	can_construct_potential = {
+				OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_lacquer_garden_01 = {
+	type_icon = "resource_buildings/lacquerware_workshop.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.05
+		province_size_baseline_add = -4
+		supply_limit = 20
+	}
+	can_construct_potential = {
+				OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_MST_VLY
+		}
+	}
+	next_building = taga_lacquer_garden_02
+	show_disabled = yes
+	ai_value = {
+		base = 8.9
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_lacquer_garden_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.1
+		province_size_baseline_add = -8
+		supply_limit = 40
+	}
+	can_construct_potential = {
+				OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_MST_VLY
+		}
+	}
+	next_building = taga_lacquer_garden_03
+	show_disabled = yes
+	ai_value = {
+		base = 8.7
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_lacquer_garden_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.15
+		province_size_baseline_add = -12
+		supply_limit = 60
+	}
+	can_construct_potential = {
+				OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_MST_VLY
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.5
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_oil_press_01 = {
+	type_icon = "resource_buildings/oil_buildings.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.04
+		supply_limit = 30
+		popular_opinion_add = 1
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_oil_press_02
+	show_disabled = yes
+	ai_value = {
+		base = 8.7
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_new_building_modifier = yes
+	}
+}
+
+taga_oil_press_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.08
+		supply_limit = 60
+		popular_opinion_add = 2
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	next_building = taga_oil_press_03
+	show_disabled = yes
+	ai_value = {
+		base = 8.6
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_oil_press_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.12
+		supply_limit = 90
+		popular_opinion_add = 3
+	}
+	can_construct_potential = {
+		NOT = { terrain = TAGA_DSR }
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.5
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economical_building_preference_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_resource_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}

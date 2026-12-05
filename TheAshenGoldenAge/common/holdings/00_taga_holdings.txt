@@ -1,0 +1,22 @@
+﻿# The Ashen Golden Age - 自定义领地类型
+# 县廷：以县寺为主建筑的男爵领，可建乡里、市、工官、城垒、军营五个常规区划
+
+taga_county_holding = {
+	primary_district = taga_county_district
+
+	can_be_inherited = yes
+
+	districts = {
+		taga_village_district
+
+		# Economy
+		taga_market_district
+		taga_workshop_district
+
+		# Fortifications
+		taga_rampart_district
+
+		# Military
+		taga_camp_district
+	}
+}

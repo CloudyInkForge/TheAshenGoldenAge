@@ -1,0 +1,320 @@
+﻿# The Ashen Golden Age - 治所（duchy_capital 区划）建筑
+# 主建筑：太守府（二级起州府）
+
+taga_prefecture_01 = {
+	type_icon = "duchy_buildings/governance_district.dds"
+	cost_gold = 75
+	construction_time = 180
+	levy = 10
+	province_modifier = {
+		building_slots_for_host_district = 1
+		control_baseline_add = 5
+		monthly_control_change_when_below_baseline_add = 0.01
+		monthly_urban_tax = 0.04
+		popular_opinion_add = 1
+		monthly_civic_tax = -0.06
+	}
+	duchy_capital_county_modifier = {
+		control_baseline_add = 2
+		monthly_urban_tax = 0.02
+		monthly_control_change_when_below_baseline_add = 0.005
+	}
+	next_building = taga_prefecture_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_new_district_modifier = yes
+	}
+}
+
+taga_prefecture_02 = {
+	cost_gold = 150
+	construction_time = 240
+	levy = 20
+	province_modifier = {
+		building_slots_for_host_district = 2
+		control_baseline_add = 10
+		monthly_control_change_when_below_baseline_add = 0.02
+		monthly_urban_tax = 0.08
+		popular_opinion_add = 2
+		monthly_civic_tax = -0.12
+	}
+	duchy_capital_county_modifier = {
+		control_baseline_add = 4
+		monthly_urban_tax = 0.04
+		monthly_control_change_when_below_baseline_add = 0.01
+	}
+	next_building = taga_prefecture_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_prefecture_03 = {
+	cost_gold = 300
+	construction_time = 300
+	levy = 30
+	province_modifier = {
+		building_slots_for_host_district = 3
+		control_baseline_add = 15
+		monthly_control_change_when_below_baseline_add = 0.03
+		monthly_urban_tax = 0.12
+		popular_opinion_add = 3
+		monthly_civic_tax = -0.18
+	}
+	duchy_capital_county_modifier = {
+		control_baseline_add = 6
+		monthly_urban_tax = 0.06
+		monthly_control_change_when_below_baseline_add = 0.015
+	}
+	next_building = taga_prefecture_04
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_prefecture_04 = {
+	cost_gold = 450
+	construction_time = 360
+	levy = 40
+	province_modifier = {
+		building_slots_for_host_district = 4
+		control_baseline_add = 20
+		monthly_control_change_when_below_baseline_add = 0.04
+		monthly_urban_tax = 0.16
+		popular_opinion_add = 4
+		monthly_civic_tax = -0.24
+	}
+	duchy_capital_county_modifier = {
+		control_baseline_add = 8
+		monthly_urban_tax = 0.08
+		monthly_control_change_when_below_baseline_add = 0.02
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_prefecture_gongcao_01 = {
+	type_icon = "regular_buildings/chancery_chambers.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 3
+		monthly_prestige = 0.03
+		monthly_civic_tax = -0.01
+	}
+	next_building = taga_prefecture_gongcao_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_prefecture_gongcao_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 6
+		monthly_prestige = 0.06
+		monthly_civic_tax = -0.02
+	}
+	next_building = taga_prefecture_gongcao_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_prefecture_gongcao_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 9
+		monthly_prestige = 0.09
+		monthly_civic_tax = -0.03
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_prefecture_wuguan_01 = {
+	type_icon = "duchy_buildings/tax_assessor.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_urban_tax = 0.04
+		popular_opinion_add = 1
+		monthly_control_change_when_below_baseline_add = 0.005
+	}
+	next_building = taga_prefecture_wuguan_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_prefecture_wuguan_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_urban_tax = 0.08
+		popular_opinion_add = 2
+		monthly_control_change_when_below_baseline_add = 0.01
+	}
+	next_building = taga_prefecture_wuguan_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_prefecture_wuguan_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_urban_tax = 0.12
+		popular_opinion_add = 3
+		monthly_control_change_when_below_baseline_add = 0.015
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_prefecture_duyou_01 = {
+	type_icon = "regular_buildings/postmasters_office.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 2
+		monthly_control_change_when_below_baseline_add = 0.01
+		travel_danger = -4
+	}
+	next_building = taga_prefecture_duyou_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 2 }
+	}
+}
+
+taga_prefecture_duyou_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 4
+		monthly_control_change_when_below_baseline_add = 0.02
+		travel_danger = -8
+	}
+	next_building = taga_prefecture_duyou_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 2 }
+	}
+}
+
+taga_prefecture_duyou_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 6
+		monthly_control_change_when_below_baseline_add = 0.03
+		travel_danger = -12
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 2 }
+	}
+}
+
+taga_prefecture_shangji_01 = {
+	type_icon = "duchy_buildings/exchequer.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.04
+		agricultural_tax_mult = 0.01
+		prosperity_growth = 0.004
+	}
+	next_building = taga_prefecture_shangji_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_prefecture_shangji_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.08
+		agricultural_tax_mult = 0.02
+		prosperity_growth = 0.008
+	}
+	next_building = taga_prefecture_shangji_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_prefecture_shangji_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.12
+		agricultural_tax_mult = 0.03
+		prosperity_growth = 0.012
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}

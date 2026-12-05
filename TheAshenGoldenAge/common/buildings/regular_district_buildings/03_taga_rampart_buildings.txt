@@ -1,0 +1,590 @@
+﻿# The Ashen Golden Age - 城垒（regular 区划）建筑
+# 主建筑：夯土城墙；城墙工事为三合土→包砖→多重城墙三级链
+
+taga_rampart_01 = {
+	type_icon = "district_buildings/walls_district.dds"
+	cost_gold = 50
+	construction_time = 180
+	max_garrison = 75
+	garrison_reinforcement_factor = 0.03
+	province_modifier = {
+		building_slots_for_host_district = 1
+		fort_level = 1
+		siege_phase_time = 0.05
+		control_baseline_add = 2
+		monthly_civic_tax = -0.06
+	}
+	next_building = taga_rampart_02
+	ai_value = {
+		base = 10
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_district_modifier = yes
+	}
+}
+
+taga_rampart_02 = {
+	cost_gold = 100
+	construction_time = 240
+	max_garrison = 150
+	garrison_reinforcement_factor = 0.04
+	province_modifier = {
+		building_slots_for_host_district = 2
+		fort_level = 2
+		siege_phase_time = 0.1
+		control_baseline_add = 4
+		monthly_civic_tax = -0.12
+	}
+	next_building = taga_rampart_03
+	ai_value = {
+		base = 9.8
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_rampart_03 = {
+	cost_gold = 200
+	construction_time = 300
+	max_garrison = 225
+	garrison_reinforcement_factor = 0.05
+	province_modifier = {
+		building_slots_for_host_district = 3
+		fort_level = 3
+		siege_phase_time = 0.15
+		control_baseline_add = 6
+		monthly_civic_tax = -0.18
+	}
+	next_building = taga_rampart_04
+	ai_value = {
+		base = 9.6
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_rampart_04 = {
+	cost_gold = 300
+	construction_time = 360
+	max_garrison = 300
+	garrison_reinforcement_factor = 0.06
+	province_modifier = {
+		building_slots_for_host_district = 4
+		fort_level = 4
+		siege_phase_time = 0.2
+		control_baseline_add = 8
+		monthly_civic_tax = -0.24
+	}
+	ai_value = {
+		base = 9.4
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 8 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_moat_gate_01 = {
+	type_icon = "regular_buildings/curtain_walls.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		siege_phase_time = 0.02
+		defender_holding_advantage = 2
+		commerce_tax_mult = 0.01
+		monthly_civic_tax = -0.02
+	}
+	next_building = taga_moat_gate_02
+	ai_value = {
+		base = 9.2
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_moat_gate_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		siege_phase_time = 0.04
+		defender_holding_advantage = 3
+		commerce_tax_mult = 0.02
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_moat_gate_03
+	ai_value = {
+		base = 9
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_moat_gate_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		siege_phase_time = 0.06
+		defender_holding_advantage = 4
+		commerce_tax_mult = 0.03
+		monthly_civic_tax = -0.06
+	}
+	ai_value = {
+		base = 8.8
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_outer_palisade_01 = {
+	type_icon = "old_buildings/palisades.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	max_garrison = 50
+	province_modifier = {
+		garrison_size = 0.05
+		hostile_raid_time = 0.25
+		monthly_civic_tax = -0.02
+	}
+	next_building = taga_outer_palisade_02
+	ai_value = {
+		base = 9
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_outer_palisade_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	max_garrison = 100
+	province_modifier = {
+		garrison_size = 0.1
+		hostile_raid_time = 0.5
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_outer_palisade_03
+	ai_value = {
+		base = 8.8
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_outer_palisade_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	max_garrison = 150
+	province_modifier = {
+		garrison_size = 0.15
+		hostile_raid_time = 0.75
+		monthly_civic_tax = -0.06
+	}
+	ai_value = {
+		base = 8.6
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_barbican_tower_01 = {
+	type_icon = "old_buildings/watchtowers.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		defender_holding_advantage = 2
+		stationed_archers_damage_mult = 0.025
+		stationed_archers_toughness_mult = 0.025
+		monthly_civic_tax = -0.03
+	}
+	next_building = taga_barbican_tower_02
+	ai_value = {
+		base = 8.9
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 2 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+		ai_archer_modifier = yes
+	}
+}
+
+taga_barbican_tower_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		defender_holding_advantage = 3
+		stationed_archers_damage_mult = 0.05
+		stationed_archers_toughness_mult = 0.05
+		monthly_civic_tax = -0.06
+	}
+	next_building = taga_barbican_tower_03
+	ai_value = {
+		base = 8.7
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 2 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_archer_modifier = yes
+	}
+}
+
+taga_barbican_tower_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		defender_holding_advantage = 4
+		stationed_archers_damage_mult = 0.075
+		stationed_archers_toughness_mult = 0.075
+		monthly_civic_tax = -0.09
+	}
+	ai_value = {
+		base = 8.5
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 2 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_archer_modifier = yes
+	}
+}
+
+taga_weng_city_01 = {
+	type_icon = "old_buildings/outposts.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		additional_fort_level = 1
+		siege_phase_time = 0.02
+		control_baseline_add = 1
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_weng_city_02
+	ai_value = {
+		base = 8.8
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_weng_city_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		additional_fort_level = 1
+		siege_phase_time = 0.03
+		control_baseline_add = 2
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_weng_city_03
+	ai_value = {
+		base = 8.6
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_weng_city_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		additional_fort_level = 1
+		siege_phase_time = 0.05
+		control_baseline_add = 3
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_beacon_01 = {
+	type_icon = "district_buildings/watch_tower_district.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	max_garrison = 25
+	province_modifier = {
+		control_baseline_add = 2
+		monthly_control_change_when_below_baseline_add = 0.005
+		monthly_civic_tax = -0.01
+	}
+	next_building = taga_beacon_02
+	ai_value = {
+		base = 8.8
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_beacon_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	max_garrison = 50
+	province_modifier = {
+		control_baseline_add = 3
+		monthly_control_change_when_below_baseline_add = 0.01
+		monthly_civic_tax = -0.02
+	}
+	next_building = taga_beacon_03
+	ai_value = {
+		base = 8.6
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_beacon_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	max_garrison = 75
+	province_modifier = {
+		control_baseline_add = 4
+		monthly_control_change_when_below_baseline_add = 0.015
+		monthly_civic_tax = -0.03
+	}
+	ai_value = {
+		base = 8.5
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_outwork_01 = {
+	type_icon = "old_buildings/hill_forts.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		additional_fort_level = 1
+		commerce_tax_mult = 0.03
+		control_baseline_add = 2
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_outwork_02
+	ai_value = {
+		base = 8.7
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_outwork_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		additional_fort_level = 1
+		commerce_tax_mult = 0.06
+		control_baseline_add = 4
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_outwork_03
+	ai_value = {
+		base = 8.6
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_outwork_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		additional_fort_level = 1
+		commerce_tax_mult = 0.09
+		control_baseline_add = 6
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 8.5
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_wall_work_01 = {
+	type_icon = "old_buildings/ramparts.dds"
+	cost_gold = 60
+	construction_time = 270
+	province_modifier = {
+		garrison_size = 0.1
+		epidemic_resistance = 5
+		additional_fort_level = 1
+		monthly_civic_tax = -0.04
+	}
+	next_building = taga_wall_work_02
+	ai_value = {
+		base = 9.6
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_wall_work_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		garrison_size = 0.15
+		epidemic_resistance = 8
+		control_baseline_add = 2
+		additional_fort_level = 1
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_wall_work_03
+	ai_value = {
+		base = 9.4
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 4 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_wall_work_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 4
+	max_garrison = 100
+	province_modifier = {
+		garrison_size = 0.2
+		control_baseline_add = 3
+		hostile_raid_time = 0.5
+		additional_fort_level = 2
+		monthly_civic_tax = -0.12
+	}
+	ai_value = {
+		base = 9.2
+		ai_defensive_need_modifier = yes
+		ai_walls_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+		ai_control_need_modifier = yes
+		directive_to_fortify_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}

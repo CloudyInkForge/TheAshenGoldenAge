@@ -1,0 +1,696 @@
+﻿# The Ashen Golden Age - 工官（regular 区划）建筑
+# 主建筑：工官；七条子链四槽位
+
+taga_workshop_01 = {
+	type_icon = "district_buildings/guild_district.dds"
+	cost_gold = 50
+	construction_time = 180
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_artisan_tax = 0.15
+		artisan_tax_mult = 0.02
+		province_size_baseline_add = 10
+		prosperity_growth = 0.005
+		monthly_urban_tax = 0.02
+	}
+	next_building = taga_workshop_02
+	ai_value = {
+		base = 9.6
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_district_modifier = yes
+	}
+}
+
+taga_workshop_02 = {
+	cost_gold = 100
+	construction_time = 240
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_artisan_tax = 0.27
+		artisan_tax_mult = 0.04
+		province_size_baseline_add = 20
+		prosperity_growth = 0.01
+		monthly_urban_tax = 0.04
+	}
+	next_building = taga_workshop_03
+	ai_value = {
+		base = 9.4
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_workshop_03 = {
+	cost_gold = 200
+	construction_time = 300
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_artisan_tax = 0.39
+		artisan_tax_mult = 0.06
+		province_size_baseline_add = 30
+		prosperity_growth = 0.015
+		monthly_urban_tax = 0.06
+	}
+	next_building = taga_workshop_04
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_workshop_04 = {
+	cost_gold = 300
+	construction_time = 360
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_artisan_tax = 0.51
+		artisan_tax_mult = 0.08
+		province_size_baseline_add = 40
+		prosperity_growth = 0.02
+		monthly_urban_tax = 0.08
+	}
+	ai_value = {
+		base = 9.0
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_silk_office_01 = {
+	type_icon = "district_buildings/silk_district.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.05
+		monthly_prestige = 0.02
+		prosperity_growth = 0.002
+	}
+	next_building = taga_silk_office_02
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_silk_office_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.1
+		monthly_prestige = 0.04
+		prosperity_growth = 0.004
+	}
+	next_building = taga_silk_office_03
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_silk_office_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.15
+		monthly_prestige = 0.06
+		prosperity_growth = 0.006
+	}
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_shipyard_01 = {
+	type_icon = "old_buildings/tradeport.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 20
+	province_modifier = {
+		monthly_artisan_tax = 0.05
+		monthly_maritime_tax = 0.03
+		supply_limit = 50
+	}
+	can_construct_potential = {
+		is_coastal = yes
+	}
+	next_building = taga_shipyard_02
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+		modifier = { factor = 3 is_coastal = yes }
+	}
+}
+
+taga_shipyard_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 40
+	province_modifier = {
+		monthly_artisan_tax = 0.1
+		monthly_maritime_tax = 0.06
+		supply_limit = 100
+	}
+	can_construct_potential = {
+		is_coastal = yes
+	}
+	next_building = taga_shipyard_03
+	show_disabled = yes
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		modifier = { factor = 3 is_coastal = yes }
+	}
+}
+
+taga_shipyard_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 60
+	province_modifier = {
+		monthly_artisan_tax = 0.15
+		monthly_maritime_tax = 0.09
+		supply_limit = 150
+	}
+	can_construct_potential = {
+		is_coastal = yes
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.6
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		modifier = { factor = 3 is_coastal = yes }
+	}
+}
+
+taga_crossbow_office_01 = {
+	type_icon = "regular_buildings/archery_ranges.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 20
+	province_modifier = {
+		monthly_artisan_tax = 0.05
+		stationed_archers_damage_mult = 0.025
+		stationed_archers_toughness_mult = 0.025
+	}
+	next_building = taga_crossbow_office_02
+	ai_value = {
+		base = 8.9
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+		ai_archer_modifier = yes
+	}
+}
+
+taga_crossbow_office_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 40
+	province_modifier = {
+		monthly_artisan_tax = 0.1
+		stationed_archers_damage_mult = 0.05
+		stationed_archers_toughness_mult = 0.05
+	}
+	next_building = taga_crossbow_office_03
+	ai_value = {
+		base = 8.7
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_archer_modifier = yes
+	}
+}
+
+taga_crossbow_office_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 60
+	province_modifier = {
+		monthly_artisan_tax = 0.15
+		stationed_archers_damage_mult = 0.075
+		stationed_archers_toughness_mult = 0.075
+	}
+	ai_value = {
+		base = 8.5
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_archer_modifier = yes
+	}
+}
+
+taga_forest_office_01 = {
+	type_icon = "old_buildings/logging_camps.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.08
+		supply_limit = 50
+		province_size_baseline_add = -8
+		control_baseline_add = 1
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+		}
+	}
+	next_building = taga_forest_office_02
+	show_disabled = yes
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_forest_office_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.16
+		supply_limit = 100
+		province_size_baseline_add = -16
+		control_baseline_add = 2
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+		}
+	}
+	next_building = taga_forest_office_03
+	show_disabled = yes
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_forest_office_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.24
+		supply_limit = 150
+		province_size_baseline_add = -24
+		control_baseline_add = 3
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_smelter_01 = {
+	type_icon = "regular_buildings/blacksmiths_guild.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 20
+	province_modifier = {
+		monthly_artisan_tax = 0.06
+		monthly_civic_tax = 0.02
+		province_size_baseline_add = -3
+		inverted_prosperity_per_province_size_level = 0.0002
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			county = { any_county_province = { province_has_district = taga_mining_district } }
+		}
+	}
+	next_building = taga_smelter_02
+	show_disabled = yes
+	ai_value = {
+		base = 10
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+		ai_military_context_modifier = yes
+	}
+}
+
+taga_smelter_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 40
+	province_modifier = {
+		monthly_artisan_tax = 0.12
+		monthly_civic_tax = 0.04
+		province_size_baseline_add = -6
+		inverted_prosperity_per_province_size_level = 0.0004
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			county = { any_county_province = { province_has_district = taga_mining_district } }
+		}
+	}
+	next_building = taga_smelter_03
+	show_disabled = yes
+	ai_value = {
+		base = 9.7
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_military_context_modifier = yes
+	}
+}
+
+taga_smelter_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 60
+	province_modifier = {
+		monthly_artisan_tax = 0.18
+		monthly_civic_tax = 0.06
+		province_size_baseline_add = -9
+		inverted_prosperity_per_province_size_level = 0.0006
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			county = { any_county_province = { province_has_district = taga_mining_district } }
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.4
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_military_context_modifier = yes
+	}
+}
+
+taga_kiln_01 = {
+	type_icon = "regular_buildings/tile_workshop.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.04
+		monthly_urban_tax = 0.01
+		province_size_baseline_add = 4
+		popular_opinion_add = -1
+	}
+	next_building = taga_kiln_02
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_kiln_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.08
+		monthly_urban_tax = 0.02
+		province_size_baseline_add = 8
+		popular_opinion_add = -2
+	}
+	next_building = taga_kiln_03
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_kiln_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.12
+		monthly_urban_tax = 0.03
+		province_size_baseline_add = 12
+		popular_opinion_add = -3
+	}
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_paper_office_01 = {
+	type_icon = "resource_buildings/paper_buildings.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_artisan_tax = 0.05
+		monthly_prestige = 0.02
+		control_baseline_add = 1
+		prosperity_growth = 0.002
+	}
+	next_building = taga_paper_office_02
+	ai_value = {
+		base = 8.9
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_paper_office_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_artisan_tax = 0.1
+		monthly_prestige = 0.04
+		control_baseline_add = 2
+		prosperity_growth = 0.004
+	}
+	next_building = taga_paper_office_03
+	ai_value = {
+		base = 8.7
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_paper_office_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_artisan_tax = 0.15
+		monthly_prestige = 0.06
+		control_baseline_add = 3
+		prosperity_growth = 0.006
+	}
+	ai_value = {
+		base = 8.5
+		ai_economical_building_preference_modifier = yes
+		ai_urban_identity_building_modifier = { WEIGHT = ai_building_priority_soft }
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_urban_building_modifier = yes
+		ai_income_building_modifier = yes
+		modifier = { factor = 0.5 province_size_level < 3 }
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}

@@ -1,0 +1,516 @@
+﻿# The Ashen Golden Age - 县廷（holding 区划）建筑
+# 主建筑：县寺；子建筑：八曹
+
+taga_county_seat_01 = {
+	type_icon = "holding_buildings/castle.dds"
+	cost_gold = 50
+	construction_time = 180
+	levy = 15
+	province_modifier = {
+		building_slots_for_host_district = 1
+		control_baseline_add = 5
+		monthly_control_change_when_below_baseline_add = 0.01
+		monthly_prestige = 0.1
+		monthly_urban_tax = 0.03
+		province_size_baseline_add = 6
+		monthly_civic_tax = -0.08
+	}
+	next_building = taga_county_seat_02
+	ai_value = {
+		base = 9.8
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_county_seat_02 = {
+	cost_gold = 100
+	construction_time = 240
+	levy = 25
+	province_modifier = {
+		building_slots_for_host_district = 2
+		control_baseline_add = 10
+		monthly_control_change_when_below_baseline_add = 0.02
+		monthly_prestige = 0.2
+		monthly_urban_tax = 0.06
+		province_size_baseline_add = 12
+		monthly_civic_tax = -0.16
+	}
+	next_building = taga_county_seat_03
+	ai_value = {
+		base = 9.7
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 10 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+		ai_upgrade_holding_modifier = yes
+		ai_holding_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_county_seat_03 = {
+	cost_gold = 200
+	construction_time = 300
+	levy = 35
+	province_modifier = {
+		building_slots_for_host_district = 3
+		control_baseline_add = 15
+		monthly_control_change_when_below_baseline_add = 0.03
+		monthly_prestige = 0.3
+		monthly_urban_tax = 0.09
+		province_size_baseline_add = 18
+		monthly_civic_tax = -0.24
+	}
+	next_building = taga_county_seat_04
+	ai_value = {
+		base = 9.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 10 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+		ai_upgrade_holding_modifier = yes
+		ai_holding_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_county_seat_04 = {
+	cost_gold = 300
+	construction_time = 360
+	levy = 45
+	province_modifier = {
+		building_slots_for_host_district = 4
+		control_baseline_add = 20
+		monthly_control_change_when_below_baseline_add = 0.04
+		monthly_prestige = 0.4
+		monthly_urban_tax = 0.12
+		province_size_baseline_add = 24
+		monthly_civic_tax = -0.32
+	}
+	ai_value = {
+		base = 9.5
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 10 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+		ai_upgrade_holding_modifier = yes
+		ai_holding_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_bureau_gong_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 2
+		monthly_prestige = 0.05
+		monthly_control_change_when_below_baseline_add = 0.005
+	}
+	next_building = taga_bureau_gong_02
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_bureau_gong_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 4
+		monthly_prestige = 0.1
+		monthly_control_change_when_below_baseline_add = 0.01
+	}
+	next_building = taga_bureau_gong_03
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_bureau_gong_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 6
+		monthly_prestige = 0.15
+		monthly_control_change_when_below_baseline_add = 0.015
+	}
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_bureau_zou_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_prestige = 0.1
+		monthly_control_change_when_below_baseline_add = 0.005
+		popular_opinion_add = 1
+	}
+	next_building = taga_bureau_zou_02
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+	}
+}
+
+taga_bureau_zou_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_prestige = 0.2
+		monthly_control_change_when_below_baseline_add = 0.01
+		popular_opinion_add = 2
+	}
+	next_building = taga_bureau_zou_03
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+	}
+}
+
+taga_bureau_zou_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_prestige = 0.3
+		monthly_control_change_when_below_baseline_add = 0.015
+		popular_opinion_add = 3
+	}
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+		ai_opinion_baseline_building_modifier = { VALUE = 2 }
+	}
+}
+
+taga_bureau_hu_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_urban_tax = 0.05
+		province_size_baseline_add = 8
+		monthly_province_size_change_when_below_baseline_add = 0.05
+	}
+	next_building = taga_bureau_hu_02
+	ai_value = {
+		base = 9.4
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_bureau_hu_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_urban_tax = 0.1
+		province_size_baseline_add = 16
+		monthly_province_size_change_when_below_baseline_add = 0.1
+	}
+	next_building = taga_bureau_hu_03
+	ai_value = {
+		base = 9.2
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_bureau_hu_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_urban_tax = 0.15
+		province_size_baseline_add = 24
+		monthly_province_size_change_when_below_baseline_add = 0.15
+	}
+	ai_value = {
+		base = 9.1
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_bureau_cang_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		supply_limit = 100
+		agricultural_tax_mult = 0.02
+		prosperity_growth = 0.005
+	}
+	next_building = taga_bureau_cang_02
+	ai_value = {
+		base = 9.4
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_bureau_cang_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		supply_limit = 200
+		agricultural_tax_mult = 0.04
+		prosperity_growth = 0.01
+	}
+	next_building = taga_bureau_cang_03
+	ai_value = {
+		base = 9.2
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_bureau_cang_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		supply_limit = 300
+		agricultural_tax_mult = 0.06
+		prosperity_growth = 0.015
+	}
+	ai_value = {
+		base = 9.1
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_bureau_jin_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_commerce_tax = 0.03
+		monthly_artisan_tax = 0.03
+		commerce_tax_mult = 0.01
+	}
+	next_building = taga_bureau_jin_02
+	ai_value = {
+		base = 9.4
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_bureau_jin_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_commerce_tax = 0.06
+		monthly_artisan_tax = 0.06
+		commerce_tax_mult = 0.02
+	}
+	next_building = taga_bureau_jin_03
+	ai_value = {
+		base = 9.2
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_bureau_jin_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_commerce_tax = 0.09
+		monthly_artisan_tax = 0.09
+		commerce_tax_mult = 0.03
+	}
+	ai_value = {
+		base = 9.1
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_bureau_bing_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	levy = 40
+	province_modifier = {
+		levy_size = 0.02
+		supply_limit = 50
+	}
+	next_building = taga_bureau_bing_02
+	ai_value = {
+		base = 9.1
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_bureau_bing_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	levy = 80
+	province_modifier = {
+		levy_size = 0.04
+		supply_limit = 100
+	}
+	next_building = taga_bureau_bing_03
+	ai_value = {
+		base = 8.9
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_bureau_bing_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	levy = 120
+	province_modifier = {
+		levy_size = 0.06
+		supply_limit = 150
+	}
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_bureau_zei_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 3
+		monthly_control_change_when_below_baseline_add = 0.01
+		travel_danger = -3
+	}
+	next_building = taga_bureau_zei_02
+	ai_value = {
+		base = 8.9
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+	}
+}
+
+taga_bureau_zei_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 6
+		monthly_control_change_when_below_baseline_add = 0.02
+		travel_danger = -6
+	}
+	next_building = taga_bureau_zei_03
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+	}
+}
+
+taga_bureau_zei_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 9
+		monthly_control_change_when_below_baseline_add = 0.03
+		travel_danger = -9
+	}
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+		ai_control_baseline_building_modifier = { VALUE = 5 }
+	}
+}
+
+taga_bureau_jue_01 = {
+	type_icon = "regular_buildings/capital_bureau.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		popular_opinion_add = 2
+		control_baseline_add = 1
+		monthly_prestige = 0.02
+	}
+	next_building = taga_bureau_jue_02
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 1 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_bureau_jue_02 = {
+	cost_gold = 120
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		popular_opinion_add = 4
+		control_baseline_add = 2
+		monthly_prestige = 0.04
+	}
+	next_building = taga_bureau_jue_03
+	ai_value = {
+		base = 8.8
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 2 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}
+
+taga_bureau_jue_03 = {
+	cost_gold = 240
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		popular_opinion_add = 6
+		control_baseline_add = 3
+		monthly_prestige = 0.06
+	}
+	ai_value = {
+		base = 8.7
+		ai_general_building_modifier = yes
+		ai_holding_district_building_modifier = { LEVEL = 3 }
+		ai_opinion_baseline_building_modifier = { VALUE = 3 }
+	}
+}

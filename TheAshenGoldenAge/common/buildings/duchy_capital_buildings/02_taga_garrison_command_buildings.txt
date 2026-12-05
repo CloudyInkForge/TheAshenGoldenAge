@@ -1,0 +1,374 @@
+﻿# The Ashen Golden Age - 镇所（duchy_capital 区划）建筑
+# 主建筑：都尉府（二级军府、三级起都督府）
+
+taga_garrison_command_01 = {
+	type_icon = "district_buildings/military_district.dds"
+	cost_gold = 75
+	construction_time = 180
+	levy = 40
+	max_garrison = 50
+	province_modifier = {
+		building_slots_for_host_district = 1
+		control_baseline_add = 3
+		supply_limit = 150
+		defender_holding_advantage = 3
+		monthly_civic_tax = -0.08
+	}
+	duchy_capital_county_modifier = {
+		levy_size = 0.02
+		garrison_size = 0.05
+		supply_limit_mult = 0.05
+	}
+	next_building = taga_garrison_command_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_new_district_modifier = yes
+	}
+}
+
+taga_garrison_command_02 = {
+	cost_gold = 150
+	construction_time = 240
+	levy = 80
+	max_garrison = 100
+	province_modifier = {
+		building_slots_for_host_district = 2
+		control_baseline_add = 6
+		supply_limit = 300
+		defender_holding_advantage = 6
+		monthly_civic_tax = -0.16
+	}
+	duchy_capital_county_modifier = {
+		levy_size = 0.04
+		garrison_size = 0.1
+		supply_limit_mult = 0.1
+	}
+	next_building = taga_garrison_command_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_garrison_command_03 = {
+	cost_gold = 300
+	construction_time = 300
+	levy = 120
+	max_garrison = 150
+	province_modifier = {
+		building_slots_for_host_district = 3
+		control_baseline_add = 9
+		supply_limit = 450
+		defender_holding_advantage = 9
+		monthly_civic_tax = -0.24
+	}
+	duchy_capital_county_modifier = {
+		levy_size = 0.06
+		garrison_size = 0.15
+		supply_limit_mult = 0.15
+	}
+	next_building = taga_garrison_command_04
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_garrison_command_04 = {
+	cost_gold = 450
+	construction_time = 360
+	levy = 160
+	max_garrison = 200
+	province_modifier = {
+		building_slots_for_host_district = 4
+		control_baseline_add = 12
+		supply_limit = 600
+		defender_holding_advantage = 12
+		monthly_civic_tax = -0.32
+	}
+	duchy_capital_county_modifier = {
+		levy_size = 0.08
+		garrison_size = 0.2
+		supply_limit_mult = 0.2
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_control_baseline_building_modifier = { VALUE = 6 }
+		ai_opinion_baseline_building_modifier = { VALUE = 4 }
+		ai_duchy_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_garrison_post_01 = {
+	type_icon = "old_buildings/regimental_grounds.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 30
+	max_garrison = 25
+	province_modifier = {
+		supply_limit = 50
+	}
+	next_building = taga_garrison_post_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_garrison_post_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 60
+	max_garrison = 50
+	province_modifier = {
+		supply_limit = 100
+	}
+	next_building = taga_garrison_post_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_garrison_post_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 90
+	max_garrison = 75
+	province_modifier = {
+		supply_limit = 150
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_staff_office_01 = {
+	type_icon = "duchy_buildings/military_academy.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		stationed_heavy_infantry_damage_mult = 0.02
+		stationed_heavy_cavalry_damage_mult = 0.02
+		stationed_archers_damage_mult = 0.02
+	}
+	next_building = taga_staff_office_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_staff_office_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		stationed_heavy_infantry_damage_mult = 0.04
+		stationed_heavy_cavalry_damage_mult = 0.04
+		stationed_archers_damage_mult = 0.04
+	}
+	next_building = taga_staff_office_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_staff_office_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		stationed_heavy_infantry_damage_mult = 0.06
+		stationed_heavy_cavalry_damage_mult = 0.06
+		stationed_archers_damage_mult = 0.06
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_armory_depot_01 = {
+	type_icon = "duchy_buildings/royal_armory.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 20
+	province_modifier = {
+		stationed_heavy_infantry_toughness_mult = 0.02
+		stationed_heavy_cavalry_toughness_mult = 0.02
+	}
+	county_modifier = {
+		stationed_maa_siege_value_mult = 0.03
+	}
+	next_building = taga_armory_depot_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_armory_depot_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 40
+	province_modifier = {
+		stationed_heavy_infantry_toughness_mult = 0.04
+		stationed_heavy_cavalry_toughness_mult = 0.04
+	}
+	county_modifier = {
+		stationed_maa_siege_value_mult = 0.06
+	}
+	next_building = taga_armory_depot_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_armory_depot_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 60
+	province_modifier = {
+		stationed_heavy_infantry_toughness_mult = 0.06
+		stationed_heavy_cavalry_toughness_mult = 0.06
+	}
+	county_modifier = {
+		stationed_maa_siege_value_mult = 0.09
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_rampart_office_01 = {
+	type_icon = "old_buildings/ramparts.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		defender_holding_advantage = 3
+		siege_phase_time = 0.02
+		garrison_size = 0.05
+	}
+	next_building = taga_rampart_office_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_rampart_office_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		defender_holding_advantage = 6
+		siege_phase_time = 0.03
+		garrison_size = 0.1
+	}
+	next_building = taga_rampart_office_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_rampart_office_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		defender_holding_advantage = 9
+		siege_phase_time = 0.05
+		garrison_size = 0.15
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_supply_depot_01 = {
+	type_icon = "old_buildings/stilted_granaries.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		supply_limit = 150
+		supply_limit_mult = 0.05
+		prosperity_growth = 0.003
+	}
+	next_building = taga_supply_depot_02
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 1 }
+	}
+}
+
+taga_supply_depot_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		supply_limit = 300
+		supply_limit_mult = 0.1
+		prosperity_growth = 0.006
+	}
+	next_building = taga_supply_depot_03
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_supply_depot_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		supply_limit = 450
+		supply_limit_mult = 0.15
+		prosperity_growth = 0.009
+	}
+	ai_value = {
+		base = 8.6
+		ai_general_building_modifier = yes
+		ai_duchy_district_building_modifier = { LEVEL = 3 }
+	}
+}

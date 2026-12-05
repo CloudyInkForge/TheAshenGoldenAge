@@ -1,0 +1,1278 @@
+﻿# The Ashen Golden Age - 乡里（regular 区划）建筑
+# 主建筑：村庄；田/牧场/马场为甲乙丙丁单级链
+
+taga_village_01 = {
+	type_icon = "district_buildings/villages_district.dds"
+	cost_gold = 50
+	construction_time = 180
+	province_modifier = {
+		building_slots_for_host_district = 2
+		agricultural_tax_mult = 0.05
+		control_baseline_add = -5
+		prosperity_growth = 0.005
+		province_size_baseline_add = 15
+		supply_limit = 100
+		monthly_urban_tax = 0.02
+	}
+	next_building = taga_village_02
+	ai_value = {
+		base = 11
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_district_modifier = yes
+	}
+}
+
+taga_village_02 = {
+	cost_gold = 100
+	construction_time = 240
+	province_modifier = {
+		building_slots_for_host_district = 3
+		agricultural_tax_mult = 0.1
+		control_baseline_add = -10
+		prosperity_growth = 0.01
+		province_size_baseline_add = 30
+		supply_limit = 200
+		monthly_urban_tax = 0.04
+	}
+	next_building = taga_village_03
+	ai_value = {
+		base = 10.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_village_03 = {
+	cost_gold = 200
+	construction_time = 300
+	province_modifier = {
+		building_slots_for_host_district = 4
+		agricultural_tax_mult = 0.15
+		control_baseline_add = -15
+		prosperity_growth = 0.015
+		province_size_baseline_add = 45
+		supply_limit = 300
+		monthly_urban_tax = 0.06
+	}
+	next_building = taga_village_04
+	ai_value = {
+		base = 10
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_village_04 = {
+	cost_gold = 300
+	construction_time = 360
+	province_modifier = {
+		building_slots_for_host_district = 5
+		agricultural_tax_mult = 0.2
+		control_baseline_add = -20
+		prosperity_growth = 0.02
+		province_size_baseline_add = 60
+		supply_limit = 400
+		monthly_urban_tax = 0.08
+	}
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_rice_field_a = {
+	type_icon = "district_buildings/rice_district.dds"
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.34
+		province_size_baseline_add = 8
+		inverted_prosperity_per_province_size_level = 0.001
+		supply_limit = 30
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 10.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_rice_field_b = {
+	type_icon = "district_buildings/rice_district.dds"
+	cost_gold = 90
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.25
+		province_size_baseline_add = 6
+		inverted_prosperity_per_province_size_level = 0.0008
+		supply_limit = 24
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 10.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_rice_field_c = {
+	type_icon = "district_buildings/rice_district.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		province_size_baseline_add = 4
+		inverted_prosperity_per_province_size_level = 0.0006
+		supply_limit = 18
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_rice_field_d = {
+	type_icon = "district_buildings/rice_district.dds"
+	cost_gold = 30
+	construction_time = 120
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.09
+		province_size_baseline_add = 3
+		inverted_prosperity_per_province_size_level = 0.0004
+		supply_limit = 12
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_NST_PLN
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_wheat_field_a = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.34
+		province_size_baseline_add = 8
+		inverted_prosperity_per_province_size_level = 0.001
+		supply_limit = 30
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 10.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_wheat_field_b = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 90
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.25
+		province_size_baseline_add = 6
+		inverted_prosperity_per_province_size_level = 0.0008
+		supply_limit = 24
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_CT_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 10.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_wheat_field_c = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		province_size_baseline_add = 4
+		inverted_prosperity_per_province_size_level = 0.0006
+		supply_limit = 18
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_CT_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_wheat_field_d = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 30
+	construction_time = 120
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.09
+		province_size_baseline_add = 3
+		inverted_prosperity_per_province_size_level = 0.0004
+		supply_limit = 12
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_CT_PLT
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_foxtail_field_a = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.34
+		province_size_baseline_add = 8
+		inverted_prosperity_per_province_size_level = 0.001
+		supply_limit = 30
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_CT_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 10.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_foxtail_field_b = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 90
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.25
+		province_size_baseline_add = 6
+		inverted_prosperity_per_province_size_level = 0.0008
+		supply_limit = 24
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_MST_VLY
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_CT_HIL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 10.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_foxtail_field_c = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		province_size_baseline_add = 4
+		inverted_prosperity_per_province_size_level = 0.0006
+		supply_limit = 18
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_JGL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_foxtail_field_d = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 30
+	construction_time = 120
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.09
+		province_size_baseline_add = 3
+		inverted_prosperity_per_province_size_level = 0.0004
+		supply_limit = 12
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_JGL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_proso_field_a = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.34
+		province_size_baseline_add = 8
+		inverted_prosperity_per_province_size_level = 0.001
+		supply_limit = 30
+	}
+	ai_value = {
+		base = 10.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_proso_field_b = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 90
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.25
+		province_size_baseline_add = 6
+		inverted_prosperity_per_province_size_level = 0.0008
+		supply_limit = 24
+	}
+	ai_value = {
+		base = 10.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_proso_field_c = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		province_size_baseline_add = 4
+		inverted_prosperity_per_province_size_level = 0.0006
+		supply_limit = 18
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_JGL
+			terrain = TAGA_GOB
+			terrain = TAGA_DSR
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_proso_field_d = {
+	type_icon = "old_buildings/cereal_fields.dds"
+	cost_gold = 30
+	construction_time = 120
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.09
+		province_size_baseline_add = 3
+		inverted_prosperity_per_province_size_level = 0.0004
+		supply_limit = 12
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_SST_BSN
+			terrain = TAGA_MST_PLN
+			terrain = TAGA_MST_VLY
+			terrain = TAGA_NST_PLN
+			terrain = TAGA_WT_FLD
+			terrain = TAGA_WT_PLN
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_JGL
+			terrain = TAGA_GOB
+			terrain = TAGA_DSR
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_pasture_a = {
+	type_icon = "district_buildings/cattle_district.dds"
+	cost_gold = 120
+	construction_time = 365
+	province_modifier = {
+		monthly_agricultural_tax = 0.2
+		province_size_baseline_add = 7
+		inverted_prosperity_per_province_size_level = 0.0006
+		supply_limit = 40
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_JGL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_pasture_b = {
+	type_icon = "district_buildings/cattle_district.dds"
+	cost_gold = 90
+	construction_time = 270
+	province_modifier = {
+		monthly_agricultural_tax = 0.15
+		province_size_baseline_add = 5
+		inverted_prosperity_per_province_size_level = 0.0004
+		supply_limit = 30
+	}
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_pasture_c = {
+	type_icon = "district_buildings/cattle_district.dds"
+	cost_gold = 60
+	construction_time = 180
+	province_modifier = {
+		monthly_agricultural_tax = 0.1
+		province_size_baseline_add = 4
+		inverted_prosperity_per_province_size_level = 0.0003
+		supply_limit = 20
+	}
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_pasture_d = {
+	type_icon = "district_buildings/cattle_district.dds"
+	cost_gold = 30
+	construction_time = 120
+	province_modifier = {
+		monthly_agricultural_tax = 0.05
+		province_size_baseline_add = 2
+		inverted_prosperity_per_province_size_level = 0.0002
+		supply_limit = 10
+	}
+	ai_value = {
+		base = 8.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_horse_pasture_a = {
+	type_icon = "district_buildings/horses_district.dds"
+	cost_gold = 120
+	construction_time = 365
+	levy = 40
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		province_size_baseline_add = 4
+		supply_limit = 30
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_JGL
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_horse_pasture_b = {
+	type_icon = "district_buildings/horses_district.dds"
+	cost_gold = 90
+	construction_time = 270
+	levy = 30
+	province_modifier = {
+		monthly_agricultural_tax = 0.12
+		province_size_baseline_add = 3
+		supply_limit = 25
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_JGL
+			terrain = TAGA_GOB
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_horse_pasture_c = {
+	type_icon = "district_buildings/horses_district.dds"
+	cost_gold = 60
+	construction_time = 180
+	levy = 20
+	province_modifier = {
+		monthly_agricultural_tax = 0.08
+		province_size_baseline_add = 2
+		supply_limit = 20
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_JGL
+			terrain = TAGA_GOB
+			terrain = TAGA_DSR
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.6
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_horse_pasture_d = {
+	type_icon = "district_buildings/horses_district.dds"
+	cost_gold = 30
+	construction_time = 120
+	levy = 10
+	province_modifier = {
+		monthly_agricultural_tax = 0.04
+		province_size_baseline_add = 1
+		supply_limit = 15
+	}
+	can_construct_potential = {
+		OR = {
+			terrain = TAGA_JGL
+			terrain = TAGA_GOB
+			terrain = TAGA_DSR
+		}
+	}
+	show_disabled = yes
+	ai_value = {
+		base = 8.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_poultry_01 = {
+	type_icon = "old_buildings/hillside_grazing.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		monthly_agricultural_tax = 0.1
+		supply_limit = 50
+		popular_opinion_add = 1
+		prosperity_growth = 0.002
+	}
+	next_building = taga_poultry_02
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_poultry_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		monthly_agricultural_tax = 0.16
+		supply_limit = 100
+		popular_opinion_add = 2
+		prosperity_growth = 0.004
+	}
+	next_building = taga_poultry_03
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_poultry_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		monthly_agricultural_tax = 0.22
+		supply_limit = 150
+		popular_opinion_add = 3
+		prosperity_growth = 0.006
+	}
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_post_station_01 = {
+	type_icon = "regular_buildings/courier_stations.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		control_baseline_add = 3
+		monthly_control_change_when_below_baseline_add = 0.01
+		supply_limit = 100
+		travel_danger = -5
+	}
+	next_building = taga_post_station_02
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+		ai_control_need_modifier = yes
+	}
+}
+
+taga_post_station_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		control_baseline_add = 6
+		monthly_control_change_when_below_baseline_add = 0.02
+		supply_limit = 200
+		travel_danger = -10
+	}
+	next_building = taga_post_station_03
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_control_need_modifier = yes
+	}
+}
+
+taga_post_station_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		control_baseline_add = 9
+		monthly_control_change_when_below_baseline_add = 0.03
+		supply_limit = 300
+		travel_danger = -15
+	}
+	ai_value = {
+		base = 8.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_control_need_modifier = yes
+	}
+}
+
+taga_irrigation_01 = {
+	type_icon = "resource_buildings/irrigation_network.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		agricultural_tax_mult = 0.04
+		prosperity_growth = 0.01
+		province_size_baseline_add = 4
+		epidemic_resistance = 5
+	}
+	next_building = taga_irrigation_02
+	ai_value = {
+		base = 11
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+		modifier = { factor = 1.5 OR = { terrain = TAGA_SST_BSN terrain = TAGA_MST_PLN } }
+		modifier = { factor = 0.4 terrain = TAGA_DSR }
+	}
+}
+
+taga_irrigation_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		agricultural_tax_mult = 0.08
+		prosperity_growth = 0.02
+		province_size_baseline_add = 8
+		epidemic_resistance = 10
+	}
+	next_building = taga_irrigation_03
+	ai_value = {
+		base = 10.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		modifier = { factor = 1.5 OR = { terrain = TAGA_SST_BSN terrain = TAGA_MST_PLN } }
+		modifier = { factor = 0.4 terrain = TAGA_DSR }
+	}
+}
+
+taga_irrigation_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		agricultural_tax_mult = 0.12
+		prosperity_growth = 0.03
+		province_size_baseline_add = 12
+		epidemic_resistance = 15
+	}
+	ai_value = {
+		base = 10
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		modifier = { factor = 1.5 OR = { terrain = TAGA_SST_BSN terrain = TAGA_MST_PLN } }
+		modifier = { factor = 0.4 terrain = TAGA_DSR }
+	}
+}
+
+taga_granary_01 = {
+	type_icon = "old_buildings/stilted_granaries.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		supply_limit = 150
+		prosperity_growth = 0.005
+		monthly_province_size_change_when_below_baseline_add = 0.05
+		agricultural_tax_mult = 0.01
+	}
+	next_building = taga_granary_02
+	ai_value = {
+		base = 9.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_granary_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		supply_limit = 300
+		prosperity_growth = 0.01
+		monthly_province_size_change_when_below_baseline_add = 0.1
+		agricultural_tax_mult = 0.02
+	}
+	next_building = taga_granary_03
+	ai_value = {
+		base = 9.2
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_granary_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		supply_limit = 450
+		prosperity_growth = 0.015
+		monthly_province_size_change_when_below_baseline_add = 0.15
+		agricultural_tax_mult = 0.03
+	}
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_village_shrine_01 = {
+	type_icon = "regular_buildings/wayside_shrines.dds"
+	cost_gold = 30
+	construction_time = 180
+	district_level_requirement = 1
+	province_modifier = {
+		popular_opinion_add = 2
+		levy_size = 0.02
+		monthly_control_change_when_below_baseline_add = 0.005
+		monthly_piety = 0.05
+		prosperity_growth = 0.002
+	}
+	next_building = taga_village_shrine_02
+	ai_value = {
+		base = 9
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_new_building_modifier = yes
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_village_shrine_02 = {
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 2
+	province_modifier = {
+		popular_opinion_add = 4
+		levy_size = 0.04
+		monthly_control_change_when_below_baseline_add = 0.01
+		monthly_piety = 0.1
+		prosperity_growth = 0.004
+	}
+	next_building = taga_village_shrine_03
+	ai_value = {
+		base = 8.8
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_pious_building_preference_modifier = yes
+	}
+}
+
+taga_village_shrine_03 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	province_modifier = {
+		popular_opinion_add = 6
+		levy_size = 0.06
+		monthly_control_change_when_below_baseline_add = 0.015
+		monthly_piety = 0.15
+		prosperity_growth = 0.006
+	}
+	ai_value = {
+		base = 8.5
+		ai_economical_building_preference_modifier = yes
+		ai_rural_building_modifier = yes
+		directive_to_build_economy_modifier = yes
+		ai_general_building_modifier = yes
+		ai_economic_terrain_modifier = yes
+		ai_income_building_modifier = yes
+		ai_capital_preference_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_pious_building_preference_modifier = yes
+	}
+}

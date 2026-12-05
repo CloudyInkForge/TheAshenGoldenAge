@@ -1,0 +1,454 @@
+﻿# The Ashen Golden Age - 军营（regular 区划）建筑
+# 主建筑：营；只给征召兵、守军、补给，不给税与规模
+
+taga_camp_01 = {
+	type_icon = "district_buildings/barracks_district.dds"
+	cost_gold = 50
+	construction_time = 180
+	levy = 60
+	max_garrison = 25
+	garrison_reinforcement_factor = 0.02
+	province_modifier = {
+		building_slots_for_host_district = 1
+		levy_size = 0.05
+		supply_limit = 100
+		control_baseline_add = 1
+		stationed_pikemen_damage_mult = 0.01
+		stationed_pikemen_toughness_mult = 0.01
+		monthly_civic_tax = -0.05
+	}
+	next_building = taga_camp_02
+	ai_value = {
+		base = 11
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_district_modifier = yes
+	}
+}
+
+taga_camp_02 = {
+	cost_gold = 100
+	construction_time = 240
+	levy = 120
+	max_garrison = 50
+	garrison_reinforcement_factor = 0.03
+	province_modifier = {
+		building_slots_for_host_district = 2
+		levy_size = 0.1
+		supply_limit = 200
+		control_baseline_add = 2
+		stationed_pikemen_damage_mult = 0.02
+		stationed_pikemen_toughness_mult = 0.02
+		monthly_civic_tax = -0.1
+	}
+	next_building = taga_camp_03
+	ai_value = {
+		base = 10.6
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_camp_03 = {
+	cost_gold = 200
+	construction_time = 300
+	levy = 180
+	max_garrison = 75
+	garrison_reinforcement_factor = 0.04
+	province_modifier = {
+		building_slots_for_host_district = 3
+		levy_size = 0.15
+		supply_limit = 300
+		control_baseline_add = 3
+		stationed_pikemen_damage_mult = 0.03
+		stationed_pikemen_toughness_mult = 0.03
+		monthly_civic_tax = -0.15
+	}
+	next_building = taga_camp_04
+	ai_value = {
+		base = 10.2
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_camp_04 = {
+	cost_gold = 300
+	construction_time = 360
+	levy = 240
+	max_garrison = 100
+	garrison_reinforcement_factor = 0.05
+	province_modifier = {
+		building_slots_for_host_district = 4
+		levy_size = 0.2
+		supply_limit = 400
+		control_baseline_add = 4
+		stationed_pikemen_damage_mult = 0.04
+		stationed_pikemen_toughness_mult = 0.04
+		monthly_civic_tax = -0.2
+	}
+	ai_value = {
+		base = 9.8
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_district_upgrade_modifier = { LEVEL = 4 }
+	}
+}
+
+taga_small_camp_a = {
+	type_icon = "old_buildings/military_camps.dds"
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 3
+	levy = 60
+	max_garrison = 30
+	province_modifier = {
+		supply_limit = 60
+		control_baseline_add = 1
+	}
+	ai_value = {
+		base = 9.6
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_small_camp_b = {
+	type_icon = "old_buildings/military_camps.dds"
+	cost_gold = 90
+	construction_time = 270
+	district_level_requirement = 2
+	levy = 45
+	max_garrison = 24
+	province_modifier = {
+		supply_limit = 45
+		control_baseline_add = 1
+	}
+	ai_value = {
+		base = 9.3
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_small_camp_c = {
+	type_icon = "old_buildings/military_camps.dds"
+	cost_gold = 60
+	construction_time = 180
+	district_level_requirement = 1
+	levy = 30
+	max_garrison = 16
+	province_modifier = {
+		supply_limit = 30
+		control_baseline_add = 0
+	}
+	ai_value = {
+		base = 9
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_small_camp_d = {
+	type_icon = "old_buildings/military_camps.dds"
+	cost_gold = 30
+	construction_time = 120
+	district_level_requirement = 1
+	levy = 18
+	max_garrison = 10
+	province_modifier = {
+		supply_limit = 20
+		control_baseline_add = 0
+	}
+	ai_value = {
+		base = 8.6
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_naval_camp_01 = {
+	type_icon = "district_buildings/port_district.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 20
+	province_modifier = {
+		stationed_skirmishers_damage_mult = 0.025
+		stationed_skirmishers_toughness_mult = 0.025
+		stationed_archers_damage_mult = 0.01
+	}
+	next_building = taga_naval_camp_02
+	ai_value = {
+		base = 9.6
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_naval_camp_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 40
+	province_modifier = {
+		stationed_skirmishers_damage_mult = 0.05
+		stationed_skirmishers_toughness_mult = 0.05
+		stationed_archers_damage_mult = 0.02
+	}
+	next_building = taga_naval_camp_03
+	ai_value = {
+		base = 9.3
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_naval_camp_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 60
+	province_modifier = {
+		stationed_skirmishers_damage_mult = 0.075
+		stationed_skirmishers_toughness_mult = 0.075
+		stationed_archers_damage_mult = 0.03
+	}
+	ai_value = {
+		base = 9
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_horse_camp_01 = {
+	type_icon = "old_buildings/stables.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 20
+	province_modifier = {
+		stationed_light_cavalry_damage_mult = 0.025
+		stationed_light_cavalry_toughness_mult = 0.025
+		stationed_heavy_cavalry_damage_mult = 0.01
+	}
+	next_building = taga_horse_camp_02
+	ai_value = {
+		base = 9.6
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+		ai_light_cavalry_modifier = yes
+	}
+}
+
+taga_horse_camp_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 40
+	province_modifier = {
+		stationed_light_cavalry_damage_mult = 0.05
+		stationed_light_cavalry_toughness_mult = 0.05
+		stationed_heavy_cavalry_damage_mult = 0.02
+	}
+	next_building = taga_horse_camp_03
+	ai_value = {
+		base = 9.3
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_light_cavalry_modifier = yes
+	}
+}
+
+taga_horse_camp_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 60
+	province_modifier = {
+		stationed_light_cavalry_damage_mult = 0.075
+		stationed_light_cavalry_toughness_mult = 0.075
+		stationed_heavy_cavalry_damage_mult = 0.03
+	}
+	ai_value = {
+		base = 9
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_light_cavalry_modifier = yes
+	}
+}
+
+taga_siege_workshop_01 = {
+	type_icon = "district_buildings/siege_workshop_district.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	levy = 10
+	province_modifier = {
+		stationed_pikemen_damage_mult = 0.025
+		stationed_pikemen_toughness_mult = 0.025
+	}
+	county_modifier = {
+		stationed_maa_siege_value_mult = 0.05
+	}
+	next_building = taga_siege_workshop_02
+	ai_value = {
+		base = 8.9
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+	}
+}
+
+taga_siege_workshop_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	levy = 20
+	province_modifier = {
+		stationed_pikemen_damage_mult = 0.05
+		stationed_pikemen_toughness_mult = 0.05
+	}
+	county_modifier = {
+		stationed_maa_siege_value_mult = 0.1
+	}
+	next_building = taga_siege_workshop_03
+	ai_value = {
+		base = 8.7
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+	}
+}
+
+taga_siege_workshop_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	levy = 30
+	province_modifier = {
+		stationed_pikemen_damage_mult = 0.075
+		stationed_pikemen_toughness_mult = 0.075
+	}
+	county_modifier = {
+		stationed_maa_siege_value_mult = 0.15
+	}
+	ai_value = {
+		base = 8.5
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+	}
+}
+
+taga_general_office_01 = {
+	type_icon = "regular_buildings/warrior_lodges.dds"
+	cost_gold = 60
+	construction_time = 270
+	district_level_requirement = 1
+	province_modifier = {
+		levy_size = 0.02
+		garrison_size = 0.05
+		supply_limit = 100
+		control_baseline_add = 2
+	}
+	next_building = taga_general_office_02
+	ai_value = {
+		base = 10
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_new_building_modifier = yes
+		ai_control_need_modifier = yes
+	}
+}
+
+taga_general_office_02 = {
+	cost_gold = 120
+	construction_time = 365
+	district_level_requirement = 2
+	province_modifier = {
+		levy_size = 0.04
+		garrison_size = 0.1
+		supply_limit = 200
+		control_baseline_add = 4
+	}
+	next_building = taga_general_office_03
+	ai_value = {
+		base = 9.7
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
+		ai_control_need_modifier = yes
+	}
+}
+
+taga_general_office_03 = {
+	cost_gold = 240
+	construction_time = 1095
+	district_level_requirement = 3
+	province_modifier = {
+		levy_size = 0.06
+		garrison_size = 0.15
+		supply_limit = 300
+		control_baseline_add = 6
+	}
+	ai_value = {
+		base = 9.4
+		ai_military_context_modifier = yes
+		directive_to_build_military_modifier = yes
+		ai_military_district_modifier = yes
+		ai_general_building_modifier = yes
+		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
+		ai_control_need_modifier = yes
+	}
+}
