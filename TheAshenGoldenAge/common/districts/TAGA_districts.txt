@@ -220,18 +220,15 @@ taga_mining_district = {
 }
 
 taga_palace_district = {
-	primary_building = taga_palace_core_01
-	type = duchy_capital
+	type = special
 	color = district_capital
-
-	background = {
-		reference = "gfx/interface/illustrations/event_scenes/tgp_asia_throne_room.dds"
-	}
-
+	primary_building = taga_palace_core_01
 	is_enabled = {
 		scope:holder = { highest_held_title_tier >= tier_duke }
 	}
-
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/tgp_asia_throne_room.dds"
+	}
 	buildings = {
 		taga_palace_hall_01
 		taga_palace_inner_01
@@ -249,6 +246,7 @@ taga_palace_district = {
 		taga_gate_tower_01
 	}
 }
+
 
 taga_prefecture_district = {
 	primary_building = taga_prefecture_01

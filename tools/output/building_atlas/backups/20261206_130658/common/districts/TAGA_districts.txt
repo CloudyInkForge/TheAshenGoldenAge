@@ -1,0 +1,286 @@
+﻿# The Ashen Golden Age - 11 个自定义区划
+
+taga_county_district = {
+	primary_building = taga_county_seat_01
+	type = holding
+	color = district_urban
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/tgp_examination_room.dds"
+	}
+
+	buildings = {
+		taga_bureau_gong_01
+		taga_bureau_zou_01
+		taga_bureau_hu_01
+		taga_bureau_cang_01
+		taga_bureau_jin_01
+		taga_bureau_bing_01
+		taga_bureau_zei_01
+		taga_bureau_jue_01
+	}
+}
+
+taga_village_district = {
+	primary_building = taga_village_01
+	type = regular
+	color = district_rural
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/mpo_rural_village_asian.dds"
+	}
+
+	can_be_replaced = yes
+
+	buildings = {
+		taga_rice_field_a
+		taga_rice_field_b
+		taga_rice_field_c
+		taga_rice_field_d
+		taga_wheat_field_a
+		taga_wheat_field_b
+		taga_wheat_field_c
+		taga_wheat_field_d
+		taga_foxtail_field_a
+		taga_foxtail_field_b
+		taga_foxtail_field_c
+		taga_foxtail_field_d
+		taga_proso_field_a
+		taga_proso_field_b
+		taga_proso_field_c
+		taga_proso_field_d
+		taga_pasture_a
+		taga_pasture_b
+		taga_pasture_c
+		taga_pasture_d
+		taga_horse_pasture_a
+		taga_horse_pasture_b
+		taga_horse_pasture_c
+		taga_horse_pasture_d
+		taga_post_station_01
+		taga_irrigation_01
+		taga_granary_01
+		taga_village_shrine_01
+		taga_poultry_01
+	}
+}
+
+taga_market_district = {
+	primary_building = taga_market_east_01
+	type = regular
+	color = district_economy
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/tgp_market_asia_crowd.dds"
+	}
+
+	can_be_replaced = yes
+
+	buildings = {
+		taga_market_south_01
+		taga_market_west_01
+		taga_market_north_01
+		taga_market_army_01
+		taga_market_salt_01
+		taga_market_border_01
+		taga_market_equalizer_01
+		taga_market_hostel_01
+	}
+}
+
+taga_workshop_district = {
+	primary_building = taga_workshop_01
+	type = regular
+	color = district_economy
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/gdp_artisans_street_asia_crowd.dds"
+	}
+
+	can_be_replaced = yes
+
+	buildings = {
+		taga_silk_office_01
+		taga_shipyard_01
+		taga_crossbow_office_01
+		taga_forest_office_01
+		taga_smelter_01
+		taga_kiln_01
+		taga_paper_office_01
+	}
+}
+
+taga_rampart_district = {
+	primary_building = taga_rampart_01
+	type = regular
+	color = district_military
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/ep3_city_gate.dds"
+	}
+
+	can_be_replaced = yes
+
+	buildings = {
+		taga_moat_gate_01
+		taga_outer_palisade_01
+		taga_barbican_tower_01
+		taga_weng_city_01
+		taga_wall_work_01
+		taga_beacon_01
+		taga_outwork_01
+	}
+}
+
+taga_camp_district = {
+	primary_building = taga_camp_01
+	type = regular
+	color = district_military
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/armory.dds"
+	}
+
+	can_be_replaced = yes
+
+	buildings = {
+		taga_small_camp_a
+		taga_small_camp_b
+		taga_small_camp_c
+		taga_small_camp_d
+		taga_naval_camp_01
+		taga_horse_camp_01
+		taga_siege_workshop_01
+		taga_general_office_01
+	}
+}
+
+taga_garden_district = {
+	primary_building = taga_hemp_field_01
+	type = resource
+	color = district_rural
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/farms.dds"
+	}
+
+	can_be_replaced = yes
+
+	buildings = {
+		taga_mulberry_garden_01
+		taga_hemp_lower_01
+		taga_jujube_garden_01
+		taga_orchard_01
+		taga_citrus_garden_01
+		taga_lacquer_garden_01
+		taga_oil_press_01
+	}
+}
+
+taga_mining_district = {
+	primary_building = taga_mining_office_01
+	type = special
+	color = district_economy
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/fp3_cave.dds"
+	}
+
+	is_enabled = {
+		OR = {
+			terrain = TAGA_CT_HIL
+			terrain = TAGA_WT_HIL
+			terrain = TAGA_NST_HIL
+			terrain = TAGA_MST_HIL
+			terrain = TAGA_SST_HIL
+			terrain = TAGA_CT_PLT
+			terrain = TAGA_GOB
+			terrain = TAGA_DSR
+		}
+	}
+
+	buildings = {
+		taga_salt_office_a
+		taga_salt_office_b
+		taga_salt_office_c
+		taga_salt_office_d
+		taga_iron_office_a
+		taga_iron_office_b
+		taga_iron_office_c
+		taga_iron_office_d
+		taga_copper_office_a
+		taga_copper_office_b
+		taga_copper_office_c
+		taga_copper_office_d
+		taga_gold_office_a
+		taga_gold_office_b
+		taga_gold_office_c
+		taga_gold_office_d
+	}
+}
+
+taga_palace_district = {
+	primary_building = taga_palace_core_01
+	type = duchy_capital
+	color = district_capital
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/tgp_asia_throne_room.dds"
+	}
+
+	is_enabled = {
+		scope:holder = { highest_held_title_tier >= tier_duke }
+	}
+
+	buildings = {
+		taga_palace_hall_01
+		taga_palace_inner_01
+		taga_palace_harem_01
+		taga_palace_empress_01
+		taga_palace_dowager_01
+		taga_palace_crown_01
+		taga_palace_secondary_01
+		taga_palace_park_01
+		taga_three_excellencies_01
+		taga_observatory_01
+		taga_mingtang_01
+		taga_ancestral_temple_01
+		taga_imperial_guard_01
+		taga_gate_tower_01
+	}
+}
+
+taga_prefecture_district = {
+	primary_building = taga_prefecture_01
+	type = duchy_capital
+	color = district_capital
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/tgp_examination_room.dds"
+	}
+
+	buildings = {
+		taga_prefecture_gongcao_01
+		taga_prefecture_wuguan_01
+		taga_prefecture_duyou_01
+		taga_prefecture_shangji_01
+	}
+}
+
+taga_garrison_command_district = {
+	primary_building = taga_garrison_command_01
+	type = duchy_capital
+	color = district_capital
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/armory.dds"
+	}
+
+	buildings = {
+		taga_garrison_post_01
+		taga_staff_office_01
+		taga_armory_depot_01
+		taga_rampart_office_01
+		taga_supply_depot_01
+	}
+}
