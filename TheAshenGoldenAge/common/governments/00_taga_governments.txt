@@ -1,6 +1,16 @@
 ﻿# The Ashen Golden Age - 政体覆写
 # 本文件只覆写 feudal_government 一个政体，其余政体沿用原版。
-# 与 1.21 原版相比，唯一改动是 valid_holdings 追加 taga_county_holding。
+# 与 1.21 原版的差异：
+#   1) valid_holdings 追加 taga_county_holding —— 封建领主可直接持有县廷男爵领，
+#      因此"县廷占郡治首府、castle 退居次级男爵领"的县不会因政体不合格而丢地；
+#   2) required_county_holdings 保持原版 { castle_holding city_holding church_holding } 不动。
+#      它的语义是"县内先存在这些类型，才允许新建男爵领"，与县廷无冲突；
+#      若缩成 { castle_holding }，会让全图 650 个 holding = auto 的县失去城市/教堂，不予改动。
+# 若日后要让新建男爵领默认落成县廷（而不是 castle），改为：
+#   primary_holding = taga_county_holding
+#   valid_holdings = { castle_holding temple_citadel_holding }
+#   required_county_holdings = { taga_county_holding }
+# 本轮测试不切此开关：全图仍有 402 个 castle 男爵领，保住 castle 为首要类型风险最小。
 
 feudal_government = {
 	government_rules = {
@@ -17,7 +27,7 @@ feudal_government = {
 
 	primary_holding = castle_holding
 	valid_holdings = { temple_citadel_holding taga_county_holding }
-	required_county_holdings = { castle_holding }
+	required_county_holdings = { castle_holding city_holding church_holding }
 
 	vassal_contract_group = feudal_vassal
 
